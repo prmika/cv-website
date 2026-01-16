@@ -65,25 +65,27 @@ body {
 }
 
 .nav-container {
-  max-width: 1200px;
   margin: 0 auto;
   padding: 0 2rem;
   display: flex;
   justify-content: space-between;
   align-items: center;
   height: 70px;
+  position: relative;
+}
+
+.nav-left {
+  justify-content: flex-start;
+}
+
+.nav-right {
+  justify-content: flex-end;
 }
 
 .logo {
   font-size: 1.5rem;
   font-weight: 700;
   color: var(--accent);
-}
-
-.nav-menu {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
 }
 
 .theme-toggle,
@@ -106,6 +108,9 @@ body {
   display: flex;
   gap: 2rem;
   align-items: center;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
 }
 
 .nav-links a {
@@ -147,16 +152,17 @@ body {
     flex-direction: column;
     padding: 2rem;
     border-bottom: 1px solid var(--border);
-    transform: translateY(-100%);
+    transform: translateX(-50%) translateY(-100%);
     opacity: 0;
     visibility: hidden;
     transition: all 0.3s ease;
   }
 
   .nav-links.open {
-    transform: translateY(0);
+    transform: translateX(0) translateY(0);
     opacity: 1;
     visibility: visible;
+    height: 100vh;
   }
 
   .menu-toggle {
@@ -569,20 +575,17 @@ html {
   scroll-behavior: smooth;
 }
 
-/* Custom scrollbar */
+/* Hide scrollbar */
 ::-webkit-scrollbar {
-  width: 8px;
+  display: none;
 }
 
-::-webkit-scrollbar-track {
-  background: var(--bg-secondary);
+/* Hide scrollbar for Firefox */
+html {
+  scrollbar-width: none;
 }
 
-::-webkit-scrollbar-thumb {
-  background: var(--accent);
-  border-radius: 4px;
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: var(--accent-hover);
+/* Hide scrollbar for IE and Edge */
+body {
+  -ms-overflow-style: none;
 }

@@ -13,6 +13,7 @@ import {
   Sun,
 } from "lucide-react";
 import "./App.css";
+import { Projects } from "./sections/Projects";
 
 function App() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -32,24 +33,14 @@ function App() {
       {/* Navigation */}
       <nav className="nav">
         <div className="nav-container">
-          <motion.div
-            className="logo"
-            initial={{ opacity: 0, x: -20 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.5 }}
-          >
-            Miika
-          </motion.div>
-
-          <div className="nav-menu">
-            <button className="theme-toggle" onClick={toggleTheme}>
-              {isDarkMode ? <Sun size={20} /> : <Moon size={20} />}
-            </button>
+          {/* Left side - Menu toggle */}
+          <div className="nav-left">
             <button className="menu-toggle" onClick={toggleMenu}>
               {isMenuOpen ? <X size={24} /> : <Menu size={24} />}
             </button>
           </div>
 
+          {/* Center - Navigation links */}
           <div className={`nav-links ${isMenuOpen ? "open" : ""}`}>
             <a href="#about" onClick={() => scrollToSection("about")}>
               About
@@ -66,6 +57,13 @@ function App() {
             <a href="#contact" onClick={() => scrollToSection("contact")}>
               Contact
             </a>
+          </div>
+
+          {/* Right side - Theme toggle */}
+          <div className="nav-right">
+            <button className="theme-toggle" onClick={toggleTheme}>
+              {isDarkMode ? <Sun size={20} /> : <Moon size={20} />}
+            </button>
           </div>
         </div>
       </nav>
@@ -229,85 +227,7 @@ function App() {
         </div>
       </section>
 
-      {/* Projects Section */}
-      <section id="projects" className="section bg-secondary">
-        <div className="container">
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
-            viewport={{ once: true }}
-          >
-            <h2>Projects</h2>
-            <div className="projects-grid">
-              <div className="project-card">
-                <h3>Project Diary</h3>
-                <p>
-                  A React-based project management application with TypeScript
-                  and Firebase integration.
-                </p>
-                <div className="project-tech">
-                  <span>React</span>
-                  <span>TypeScript</span>
-                  <span>Firebase</span>
-                </div>
-                <div className="project-links">
-                  <a href="#" className="project-link">
-                    <Github size={16} />
-                    Code
-                  </a>
-                  <a href="#" className="project-link">
-                    <ExternalLink size={16} />
-                    Live Demo
-                  </a>
-                </div>
-              </div>
-
-              <div className="project-card">
-                <h3>Math Blocks Game</h3>
-                <p>
-                  An interactive math puzzle game built with React Native and
-                  TypeScript.
-                </p>
-                <div className="project-tech">
-                  <span>React Native</span>
-                  <span>TypeScript</span>
-                  <span>Game Logic</span>
-                </div>
-                <div className="project-links">
-                  <a href="#" className="project-link">
-                    <Github size={16} />
-                    Code
-                  </a>
-                  <a href="#" className="project-link">
-                    <ExternalLink size={16} />
-                    Live Demo
-                  </a>
-                </div>
-              </div>
-
-              <div className="project-card">
-                <h3>Tax Helper Tool</h3>
-                <p>
-                  Python application for processing financial transactions and
-                  tax calculations.
-                </p>
-                <div className="project-tech">
-                  <span>Python</span>
-                  <span>Data Processing</span>
-                  <span>Excel Integration</span>
-                </div>
-                <div className="project-links">
-                  <a href="#" className="project-link">
-                    <Github size={16} />
-                    Code
-                  </a>
-                </div>
-              </div>
-            </div>
-          </motion.div>
-        </div>
-      </section>
+      <Projects />
 
       {/* Contact Section */}
       <section id="contact" className="section">
@@ -324,15 +244,18 @@ function App() {
               projects.
             </p>
             <div className="contact-links">
-              <a href="mailto:miika@example.com" className="contact-link">
+              <a href="mailto:maippi34@gmail.com" className="contact-link">
                 <Mail size={24} />
-                <span>miika@example.com</span>
+                <span>maippi34@gmail.com</span>
               </a>
-              <a href="https://github.com/miika" className="contact-link">
+              <a href="https://github.com/prmika" className="contact-link">
                 <Github size={24} />
                 <span>GitHub</span>
               </a>
-              <a href="https://linkedin.com/in/miika" className="contact-link">
+              <a
+                href="https://www.linkedin.com/in/kauppinenmiika/"
+                className="contact-link"
+              >
                 <Linkedin size={24} />
                 <span>LinkedIn</span>
               </a>
@@ -340,13 +263,12 @@ function App() {
           </motion.div>
         </div>
       </section>
-
       {/* Footer */}
-      <footer className="footer">
-        <div className="container">
-          <p>&copy; 2025 Miika. All rights reserved.</p>
-        </div>
-      </footer>
+      {/* <footer className="footer"> */}
+      {/* <div className="container">
+          <p>&copy; {new Date().getFullYear()} All rights reserved.</p>
+        </div> */}
+      {/* </footer> */}
     </div>
   );
 }
