@@ -1,9 +1,10 @@
 import { motion } from "framer-motion";
 import { ExternalLink, Github } from "lucide-react";
+import { useTranslation } from "react-i18next";
 
 interface Project {
-  title: string;
-  description: string;
+  id: string; // Add id to refer in translations
+  title: string; // Or default title
   tech: string[];
   github?: string;
   demo?: string;
@@ -11,23 +12,27 @@ interface Project {
 
 const projects: Project[] = [
   {
+    id: "taxHelper",
     title: "Tax Helper",
-    description:
-      `Web application to make tax reports from cryptocurrency transaction files. Made out of personal need to simplify the tax reporting process for cryptocurrency transactions.
-      `,
     tech: ["Python", "FastAPI", "React", "TypeScript"],
     github: "https://github.com/prmika/coinmotion-transaction-helper",
   },
   {
+    id: "projectDiary",
     title: "Project Diary",
-    description:
-      "A project management and tracking application built with modern web technologies. A simple UI project to practice React and TypeScript.",
     tech: ["React", "TypeScript", "Node.js"],
     github: "https://github.com/prmika/ProjectDiary",
   },
+  {
+    id: "homeAutomation",
+    title: "Home Automation",
+    tech: ["node-red", "IoT"],
+  }
 ];
 
 export const Projects = () => {
+  const { t } = useTranslation();
+
   return (
     <section id="projects" className="section">
       <div className="container">
@@ -37,11 +42,11 @@ export const Projects = () => {
           transition={{ duration: 0.6 }}
           viewport={{ once: true }}
         >
-          <h2>Projects</h2>
+          <h2>{t("projects.title")}</h2>
           <div className="projects-grid">
             {projects.map((project, index) => (
               <motion.div
-                key={project.title}
+                key={project.id}
                 className="project-card"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -49,8 +54,8 @@ export const Projects = () => {
                 viewport={{ once: true }}
                 whileHover={{ y: -5 }}
               >
-                <h3>{project.title}</h3>
-                <p>{project.description}</p>
+                <h3>{t(`projects.items.${project.id}.title`)}</h3>
+                <p>{t(`projects.items.${project.id}.description`)}</p>
                 <div className="project-tech">
                   {project.tech.map((tech) => (
                     <span key={tech} className="tech-tag">
@@ -67,7 +72,7 @@ export const Projects = () => {
                       className="project-link"
                     >
                       <Github size={16} />
-                      Code
+                      {t("projects.code")}
                     </a>
                   )}
                   {project.demo && (
@@ -78,7 +83,7 @@ export const Projects = () => {
                       className="project-link"
                     >
                       <ExternalLink size={16} />
-                      Demo
+                      {t("projects.demo")}
                     </a>
                   )}
                 </div>

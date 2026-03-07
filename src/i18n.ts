@@ -1,0 +1,199 @@
+import i18n from "i18next";
+import { initReactI18next } from "react-i18next";
+import LanguageDetector from "i18next-browser-languagedetector";
+
+const resources = {
+  en: {
+    translation: {
+      nav: {
+        about: "About",
+        experience: "Experience",
+        skills: "Skills",
+        projects: "Projects",
+        contact: "Contact",
+      },
+      hero: {
+        title: "Software Developer",
+        description:
+          "Passionate about creating innovative solutions and beautiful user experiences",
+        getInTouch: "Get In Touch",
+        viewProjects: "View Projects",
+      },
+      about: {
+        title: "About Me",
+        p1: "I'm a passionate software developer with expertise in modern web technologies. I love problem-solving",
+        p2: "When I'm not coding, I enjoy exploring new technologies, contributing to open source projects, and continuously learning to stay up-to-date with the latest industry trends.",
+        location: "Finland, Tampere",
+      },
+      experience: {
+        title: "Experience",
+        present: "Present",
+        summer: "Summer",
+        jobs: {
+          ramboll: {
+            title: "Full Stack Developer",
+            company: "Ramboll Finland Oy",
+            p1: "Developing and maintaining Circle By Ramboll which is a platform for real estate asset management software that minimizes vacant spaces and maximizes the returns of the real estate portfolio.",
+            p2: "In addition to developing and maintaining the core application, I have also been implementing various integrations for specific customer needs. Core stack: C# .NET, Vue.js, MSSQL and GCP.",
+          },
+          taksi: {
+            title: "Full Stack Developer Trainee",
+            company: "Taksi Tampere Oy",
+            p1: "Developed a small internal tool to help billing team to handle taxi ride data and payments.",
+            p2: "Core stack: Python, Flask and React.",
+          },
+          school: {
+            title: "Bachelor's Degree Programme in Software Engineering",
+            company: "Tampere University of Applied Sciences",
+            p1: 'Studied software development with a focus on web development. I also completed a student exchange at Instituto Superior de Engenharia do Porto (ISEP) in Portugal during winter 2022-2023. I did my thesis on the topic of "Using GitHub Copilot to Advance Software Development" which included a case study on the implementation of an AI pair programmer in a development team.',
+            thesis: "Thesis",
+          },
+        },
+      },
+      skills: {
+        title: "Skills Matrix",
+        frontend: "Frontend",
+        backend: "Backend",
+        tools: "Tools & Others",
+        aiTools: "AI Tools",
+        matrix: {
+          skill: "Skill",
+          fundamental: "Fundamental",
+          intermediate: "Intermediate",
+          advanced: "Advanced",
+          expert: "Expert",
+          master: "Master",
+        },
+        description: "The table is a self-assessment of my skills in different technologies. Nowadays, I feel the gap between fundamental and good is small thanks to AI tools like GitHub Copilot. For this reason, I have put AI tools in their own category and rated them highly, as I believe they are a significant factor in the future of software development.",
+      },
+      projects: {
+        title: "Projects",
+        code: "Code",
+        demo: "Live Demo",
+        items: {
+          taxHelper: {
+            title: "Tax Helper",
+            description:
+              "Web application to make tax reports from cryptocurrency transaction files. Made out of personal need to simplify the tax reporting process for cryptocurrency transactions.",
+          },
+          projectDiary: {
+            title: "Project Diary",
+            description:
+              "A project management and tracking application built with modern web technologies. A simple UI project to practice React and TypeScript.",
+          },
+        },
+      },
+      contact: {
+        title: "Get In Touch",
+        description:
+          "",
+      },
+      footer: {
+        rights: "All rights reserved.",
+      },
+    },
+  },
+  fi: {
+    translation: {
+      nav: {
+        about: "Tietoa",
+        experience: "Kokemus",
+        skills: "Taidot",
+        projects: "Projektit",
+        contact: "Yhteystiedot",
+      },
+      hero: {
+        title: "Ohjelmistokehittäjä",
+        description:
+          "Intohimona luoda innovatiivisia ratkaisuja ja kauniita käyttäjäkokemuksia",
+        getInTouch: "Ota yhteyttä",
+        viewProjects: "Katso projektit",
+      },
+      about: {
+        title: "Tietoja minusta",
+        p1: "Olen motivoitunut ja tuloshakuinen Full stack-kehittäjä, jolta hoituu sekä frontend- että backend-kehitys. Minulta löytyy kokemusta myös esimerkiksi integraatioiden toteuttamisesta suunnittelusta aina julkaisuun.",
+        p2: "Jos en koodaa, olen todennäköisesti joko thai nyrkkeilemässä tai pelaamassa tennistä.",
+        location: "Tampere, Suomi",
+      },
+      experience: {
+        title: "Kokemus",
+        present: "",
+        summer: "Kesä",
+        jobs: {
+          ramboll: {
+            title: "Full Stack Developer",
+            company: "Ramboll Finland Oy",
+            p1: "Circle By Ramboll sovelluksen kehitys ja ylläpito. Circle on älykäs kiinteistöomaisuuden ja vuokrauksen hallintaohjelmisto, joka minimoi hukkaneliöt ja maksimoi kiinteistöportfolion tuotot.",
+            p2: "Sovelluksen kehittämisen ja ylläpidon lisäksi olen myös ollut toteuttamassa erilaisia integraatioita asiakkaiden tarpeisiin. Stäkki: C# .NET, Vue.js, MSSQL ja GCP.",
+          },
+          taksi: {
+            title: "Full Stack Developer harjoittelija",
+            company: "Taksi Tampere Oy",
+            p1: "Kehitin pienen työkalun auttamaan laskutustiimiä taksimatkojen tietojen ja maksujen käsittelyssä.",
+            p2: "Stäkki: Python, Flask ja React.",
+          },
+          school: {
+            title: "Tietotekniikan insinöörin tutkinto-ohjelma",
+            company: "Tampereen ammattikorkeakoulu",
+            p1: 'Opiskelin ohjelmistokehitystä painottuen web-kehitykseen. Suoritin myös opiskelijavaihdon Instituto Superior de Engenharia do Porto (ISEP) -yliopistossa Portugalissa talvella 2022-2023. Opinnäytetyöni tein aiheena "GitHub Copilotin käyttö ohjelmistokehityksen edistämiseksi", jossa selvitettiin tekoälypariohjelmoijan käyttöönottoa kehitystiimissä.',
+            thesis: "Opinnäytetyö",
+          },
+        },
+      },
+      skills: {
+        title: "Taitotaulukko",
+        frontend: "Frontend",
+        backend: "Backend",
+        tools: "Työkalut & Muut",
+        aiTools: "AI työkalut", 
+        matrix: {
+          skill: "Taito",
+          fundamental: "Perusteet",
+          intermediate: "Keskitaso",
+          advanced: "Hyvä",
+          expert: "Kiitettävä",
+          master: "Erinomainen",
+        },
+        description: "Taulukko on itsearviointi taidoistani eri teknologioissa. Nykypäivänä perusteiden ja hyvän välinen ero on mielestäni pieni tekoälytyökalujen, kuten GitHub Copilotin, ansiosta. Tämän vuoksi olen nostanut AI-työkalut omaan kategoriaansa ja arvioinut ne korkealle, koska uskon niiden olevan merkittävä tekijä ohjelmistokehityksen tulevaisuudessa. ",
+      },
+      projects: {
+        title: "Projektit",
+        code: "Repo",
+        demo: "Live Demo",
+        items: {
+          taxHelper: {
+            title: "Luovutusvoittoverolaskuri",
+            description:
+              "Ohjelma luovutusvoittoveroraporttien tekemiseen kryptovaluuttojen transaktiotiedostoista. Tehty omaan tarpeeseen yksinkertaistamaan kryptovaluuttojen veroraportointia.",
+          },
+          projectDiary: {
+            title: "Projektipäiväkirja",
+            description:
+              "Projektinhallinta- ja seurantasovellus, joka auttaa seuraamaan projektien etenemistä ja tehtävien suorittamista. Yksinkertainen käyttöliittymäprojekti Reactin ja TypeScriptin harjoitteluun.",
+          },
+        },
+      },
+      contact: {
+        title: "Ota yhteyttä",
+        description:
+          "",
+      },
+      footer: {
+        rights: "Kaikki oikeudet pidätetään.",
+      },
+    },
+  },
+};
+
+i18n
+  .use(LanguageDetector)
+  .use(initReactI18next)
+  .init({
+    resources,
+    fallbackLng: "en",
+    interpolation: {
+      escapeValue: false, // React already safes from xss
+    },
+  });
+
+export default i18n;
