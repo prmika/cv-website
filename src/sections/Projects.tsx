@@ -11,25 +11,19 @@ interface Project {
 
 const projects: Project[] = [
   {
-    title: "Project Diary",
-    description:
-      "A comprehensive project management and tracking application built with modern web technologies.",
-    tech: ["React", "TypeScript", "Node.js"],
-    github: "https://github.com/prmika/ProjectDiary",
-  },
-  {
-    title: "Math Blocks",
-    description:
-      "An interactive educational platform for learning mathematics through visual block-based programming.",
-    tech: ["JavaScript", "Canvas API", "CSS3"],
-    github: "https://github.com/prmika/math-blocks",
-  },
-  {
     title: "Tax Helper",
     description:
-      "A utility application for cryptocurrency tax calculations and reporting compliance.",
-    tech: ["React", "TypeScript", "API Integration"],
-    github: "https://github.com/prmika/coinmo-tax-maker",
+      `Web application to make tax reports from cryptocurrency transaction files. Made out of personal need to simplify the tax reporting process for cryptocurrency transactions.
+      `,
+    tech: ["Python", "FastAPI", "React", "TypeScript"],
+    github: "https://github.com/prmika/coinmotion-transaction-helper",
+  },
+  {
+    title: "Project Diary",
+    description:
+      "A project management and tracking application built with modern web technologies. A simple UI project to practice React and TypeScript.",
+    tech: ["React", "TypeScript", "Node.js"],
+    github: "https://github.com/prmika/ProjectDiary",
   },
 ];
 

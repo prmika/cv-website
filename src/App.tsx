@@ -126,15 +126,15 @@ function App() {
               <div className="contact-info">
                 <div className="contact-item">
                   <Mail size={20} />
-                  <span>miika@example.com</span>
+                  <span>maippi34@gmail.com</span>
                 </div>
                 <div className="contact-item">
                   <Phone size={20} />
-                  <span>+358 XX XXX XXXX</span>
+                  <span>+358 44 0886646</span>
                 </div>
                 <div className="contact-item">
                   <MapPin size={20} />
-                  <span>Finland</span>
+                  <span>Finland, Tampere</span>
                 </div>
               </div>
             </div>
@@ -154,27 +154,33 @@ function App() {
             <h2>Experience</h2>
             <div className="timeline">
               <div className="timeline-item">
-                <div className="timeline-date">2023 - Present</div>
+                <div className="timeline-date">2023/02 - Present</div>
                 <div className="timeline-content">
-                  <h3>Senior Software Developer</h3>
-                  <h4>Tech Company</h4>
+                  <h3>Full Stack Software Developer</h3>
+                  <h4>Ramboll Finland Oy</h4>
                   <p>
-                    Led development of web applications using React, TypeScript,
-                    and modern frameworks. Collaborated with cross-functional
-                    teams to deliver high-quality solutions.
+                    Developing and maintaining Circle By Ramboll which is a platform 
+                    for real estate asset management software that minimizes vacant spaces 
+                    and maximizes the returns of the real estate portfolio.
+                  </p>
+                  <br />
+                  <p>
+                    I have been developing and maintaining both basic web application as well as various integrations.
+                    Core stack: C# .NET, Vue.js, MSSQL, GCP.  
                   </p>
                 </div>
               </div>
               <div className="timeline-item">
-                <div className="timeline-date">2021 - 2023</div>
+                <div className="timeline-date">2022 Summer</div>
                 <div className="timeline-content">
-                  <h3>Full Stack Developer</h3>
-                  <h4>Software Agency</h4>
+                  <h3>Full Stack Developer Trainee</h3>
+                  <h4>Taksi tampere Oy</h4>
                   <p>
-                    Developed and maintained web applications using various
-                    technologies including React, Node.js, and Python. Worked
-                    closely with clients to understand requirements and deliver
-                    solutions.
+                    Developed a small internal tool to help accounting team to handle taxi driver rides and payments.  
+                  </p>
+                  <br />
+                  <p>
+                    Core stack: Python, Flask and React.
                   </p>
                 </div>
               </div>
@@ -192,21 +198,22 @@ function App() {
             transition={{ duration: 0.6 }}
             viewport={{ once: true }}
           >
-            <h2>Skills</h2>
+            <h2>Main skills</h2>
             <div className="skills-grid">
               <div className="skill-category">
                 <h3>Frontend</h3>
                 <div className="skills-list">
                   <span className="skill-tag">React</span>
+                  <span className="skill-tag">Vue</span>
                   <span className="skill-tag">TypeScript</span>
                   <span className="skill-tag">JavaScript</span>
-                  <span className="skill-tag">HTML/CSS</span>
-                  <span className="skill-tag">Vite</span>
                 </div>
               </div>
               <div className="skill-category">
                 <h3>Backend</h3>
                 <div className="skills-list">
+                  <span className="skill-tag">C# .NET</span>
+                  <span className="skill-tag">EF Core</span>
                   <span className="skill-tag">Python</span>
                   <span className="skill-tag">Node.js</span>
                   <span className="skill-tag">REST APIs</span>
@@ -216,10 +223,10 @@ function App() {
               <div className="skill-category">
                 <h3>Tools & Others</h3>
                 <div className="skills-list">
-                  <span className="skill-tag">Git</span>
-                  <span className="skill-tag">VS Code</span>
+                  <span className="skill-tag">GCP</span>
                   <span className="skill-tag">Docker</span>
-                  <span className="skill-tag">Agile</span>
+                  <span className="skill-tag">Kubernetes</span>
+                  <span className="skill-tag">Azure DevOps</span>
                 </div>
               </div>
             </div>
