@@ -15,14 +15,14 @@ const resources = {
       hero: {
         title: "Software Developer",
         description:
-          "Passionate about creating innovative solutions and beautiful user experiences",
+          "",
         getInTouch: "Get In Touch",
         viewProjects: "View Projects",
       },
       about: {
         title: "About Me",
-        p1: "I'm a passionate software developer with expertise in modern web technologies. I love problem-solving",
-        p2: "When I'm not coding, I enjoy exploring new technologies, contributing to open source projects, and continuously learning to stay up-to-date with the latest industry trends.",
+        p1: "I'm a passionate software developer with expertise in modern web technologies. I have experience in both frontend and backend development, and I enjoy working on projects that allow me to learn and grow as a developer. I'm a quick learner and a team player who is always eager to contribute and produce high-quality code.",
+        p2: "When I'm not coding, you'll likely find me either Muay Thai boxing or playing tennis.",
         location: "Finland, Tampere",
       },
       experience: {
