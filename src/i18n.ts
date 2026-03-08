@@ -81,6 +81,11 @@ const resources = {
             description:
               "A project management and tracking application built with modern web technologies. A simple UI project to practice React and TypeScript.",
           },
+          homeAutomation: {
+            title: "Home Automation",
+            description:
+              "A home automation system built using Node-RED on Android tablet and IoT devices. It allows me to control and automate various aspects of my home, such as lighting.",
+          },
         },
       },
       contact: {
@@ -105,13 +110,13 @@ const resources = {
       hero: {
         title: "Ohjelmistokehittäjä",
         description:
-          "Intohimona luoda innovatiivisia ratkaisuja ja kauniita käyttäjäkokemuksia",
+          "",
         getInTouch: "Ota yhteyttä",
         viewProjects: "Katso projektit",
       },
       about: {
         title: "Tietoja minusta",
-        p1: "Olen motivoitunut ja tuloshakuinen Full stack-kehittäjä, jolta hoituu sekä frontend- että backend-kehitys. Minulta löytyy kokemusta myös esimerkiksi integraatioiden toteuttamisesta suunnittelusta aina julkaisuun.",
+        p1: "Olen motivoitunut ja tuloshakuinen Full Stack-kehittäjä, jolta hoituu sekä frontend- että backend-kehitys. Minulta löytyy kokemusta myös esimerkiksi integraatioiden toteuttamisesta suunnittelusta aina julkaisuun asti. Olen nopea oppimaan uusia teknologioita ja työkaluja. Pystyn itseohjautuvaan työskentelyyn sekä työskentelen mielelläni tiimin jäsenenä muita auttaen, ja pyrin aina tuottamaan laadukasta   koodia.",
         p2: "Jos en koodaa, olen todennäköisesti joko thai nyrkkeilemässä tai pelaamassa tennistä.",
         location: "Tampere, Suomi",
       },
@@ -154,7 +159,7 @@ const resources = {
           expert: "Kiitettävä",
           master: "Erinomainen",
         },
-        description: "Taulukko on itsearviointi taidoistani eri teknologioissa. Nykypäivänä perusteiden ja hyvän välinen ero on mielestäni pieni tekoälytyökalujen, kuten GitHub Copilotin, ansiosta. Tämän vuoksi olen nostanut AI-työkalut omaan kategoriaansa ja arvioinut ne korkealle, koska uskon niiden olevan merkittävä tekijä ohjelmistokehityksen tulevaisuudessa. ",
+        description: "Taulukko on itsearviointi taidoistani eri teknologioissa. Perusteet ja keskitason voisi ajatella Junior-tasoksi, hyvän ja kiitettävän Mid-tasoksi ja erinomaisen Senior-tasoksi. Nykypäivänä perusteiden ja hyvän välinen ero on mielestäni pieni tekoälytyökalujen, kuten GitHub Copilotin ansiosta. Tämän vuoksi olen nostanut AI-työkalut omaan kategoriaansa ja arvioinut ne korkealle, koska uskon niiden olevan merkittävä tekijä ohjelmistokehityksen tulevaisuudessa. ",
       },
       projects: {
         title: "Projektit",
@@ -170,6 +175,11 @@ const resources = {
             title: "Projektipäiväkirja",
             description:
               "Projektinhallinta- ja seurantasovellus, joka auttaa seuraamaan projektien etenemistä ja tehtävien suorittamista. Yksinkertainen käyttöliittymäprojekti Reactin ja TypeScriptin harjoitteluun.",
+          },
+          homeAutomation: {
+            title: "Kotiautomaatio",
+            description:
+              "Kotiautomaatiojärjestelmä, joka on rakennettu Node-RED:llä Android-tabletille ja IoT-laitteilla. Sen avulla voin hallita ja automatisoida kotini eri osa-alueita, kuten valaistusta.",
           },
         },
       },

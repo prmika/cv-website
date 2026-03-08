@@ -20,13 +20,13 @@ const projects: Project[] = [
   {
     id: "projectDiary",
     title: "Project Diary",
-    tech: ["React", "TypeScript", "Node.js"],
+    tech: ["React", "TypeScript", "Node.js", "Firebase"],
     github: "https://github.com/prmika/ProjectDiary",
   },
   {
     id: "homeAutomation",
     title: "Home Automation",
-    tech: ["node-red", "IoT"],
+    tech: ["node-red", "IoT", "Android", "Linux", "Vue.js"],
   }
 ];
 
