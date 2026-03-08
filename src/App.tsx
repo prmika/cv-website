@@ -9,6 +9,7 @@ import { Skills } from "./sections/Skills";
 import { Contact } from "./sections/Contact";
 
 import { useTranslation } from "react-i18next";
+import { Analytics } from "@vercel/analytics/react";
 
 function App() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -44,6 +45,7 @@ function App() {
           <p>&copy; {new Date().getFullYear()} Miika Kauppinen - {t("footer.rights", "All rights reserved.")}</p>
         </div>
       </footer>
+      <Analytics />
     </div>
   );
 }
