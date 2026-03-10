@@ -27,7 +27,19 @@ const projects: Project[] = [
     id: "homeAutomation",
     title: "Home Automation",
     tech: ["node-red", "IoT", "Android", "Linux", "Vue.js"],
-  }
+  },
+  {
+    id: "QuestionsApp",
+    title: "Questions App",
+    tech: ["React", "Javascript"],
+    github: "https://github.com/prmika/QuestionsApp",
+  },
+  {
+    id: "personalWebsite",
+    title: "Personal Website",
+    tech: ["React", "TypeScript", "i18next"],
+    github: "https://github.com/prmika/cv-website",
+  },
 ];
 
 export const Projects = () => {

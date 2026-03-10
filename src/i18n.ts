@@ -15,7 +15,7 @@ const resources = {
       hero: {
         title: "Software Developer",
         description:
-          "",
+          "Full stack developer at Ramboll. I work mainly with C# and Vue, and occasionally break things in other languages too.",
         getInTouch: "Get In Touch",
         viewProjects: "View Projects",
       },
@@ -86,6 +86,16 @@ const resources = {
             description:
               "A home automation system built using Node-RED on Android tablet and IoT devices. It allows me to control and automate various aspects of my home, such as lighting.",
           },
+          QuestionsApp: {
+            title: "Questions App",
+            description:
+              "A simple web application built with React and JavaScript. Made to my graduation party. The game has a board with different categories and players selects a question from the board and answers it.",
+          },
+          personalWebsite: {
+            title: "Personal Website",
+            description:
+              "The website you are currently on! Built with React, TypeScript and i18next. I built this website for alternative to a traditional CV and to have a place to share my projects and skills in a more interactive way.",
+          },
         },
       },
       contact: {
@@ -110,7 +120,7 @@ const resources = {
       hero: {
         title: "Ohjelmistokehittäjä",
         description:
-          "",
+          "Full stack kehittäjä Rambollilla. Työskentelen pääasiassa C#:lla ja Vuella, mutta rikon softaa välillä myös muilla kielillä.",
         getInTouch: "Ota yhteyttä",
         viewProjects: "Katso projektit",
       },
@@ -180,6 +190,16 @@ const resources = {
             title: "Kotiautomaatio",
             description:
               "Kotiautomaatiojärjestelmä, joka on rakennettu Node-RED:llä Android-tabletille ja IoT-laitteilla. Sen avulla voin hallita ja automatisoida kotini eri osa-alueita, kuten valaistusta.",
+          },
+          QuestionsApp: {
+            title: "Questions App",
+            description:
+              "Yksinkertainen web-sovellus, joka on rakennettu Reactilla ja JavaScriptillä. Tehty valmistujaisjuhliini. Pelissä on taulu erilaisilla kategorioilla, ja pelaajat valitsevat taulusta kysymyksen, johon vastaavat. Eri kysymyksistä saa eri määrän pisteitä, ja voittaja on se, jolla on eniten pisteitä pelin lopussa.",
+          },
+          personalWebsite: {
+            title: "Portfolio-sivusto",
+            description:
+              "Sivusto, jolla olet parhaillaan! Tehty Reactilla, TypeScriptillä ja i18nextillä. Tein tämän sivuston vaihtoehdoksi perinteiselle CV:lle ja saadakseni paikan jossa jakaa projektejani ja tietojani, jota on helpompi päivittää ja ylläpitää.",
           },
         },
       },

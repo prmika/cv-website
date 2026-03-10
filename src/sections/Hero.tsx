@@ -1,12 +1,11 @@
 import { motion } from "framer-motion";
 import { useTranslation } from "react-i18next";
-import { track } from "@vercel/analytics";
 
 interface HeroProps {
   scrollToSection: (sectionId: string) => void;
 }
 
-export const Hero = ({ scrollToSection }: HeroProps) => {
+export const Hero = ({ }: HeroProps) => {
   const { t } = useTranslation();
 
   return (
@@ -20,26 +19,6 @@ export const Hero = ({ scrollToSection }: HeroProps) => {
         <h1>Miika</h1>
         <h2>{t("hero.title")}</h2>
         <p>{t("hero.description")}</p>
-        <div className="hero-buttons">
-          <button
-            className="btn primary"
-            onClick={() => {
-              track("get_in_touch_clicked");
-              scrollToSection("contact");
-            }}
-          >
-            {t("hero.getInTouch")}
-          </button>
-          <button
-            className="btn secondary"
-            onClick={() => {
-              track("view_projects_clicked");
-              scrollToSection("projects");
-            }}
-          >
-            {t("hero.viewProjects")}
-          </button>
-        </div>
       </motion.div>
     </section>
   );
