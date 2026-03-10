@@ -197,9 +197,9 @@ const resources = {
               "Yksinkertainen web-sovellus, joka on rakennettu Reactilla ja JavaScriptillä. Tehty valmistujaisjuhliini. Pelissä on taulu erilaisilla kategorioilla, ja pelaajat valitsevat taulusta kysymyksen, johon vastaavat. Eri kysymyksistä saa eri määrän pisteitä, ja voittaja on se, jolla on eniten pisteitä pelin lopussa.",
           },
           personalWebsite: {
-            title: "Portfolio-sivusto",
+            title: "Portfoliosivut",
             description:
-              "Sivusto, jolla olet parhaillaan! Tehty Reactilla, TypeScriptillä ja i18nextillä. Tein tämän sivuston vaihtoehdoksi perinteiselle CV:lle ja saadakseni paikan jossa jakaa projektejani ja tietojani, jota on helpompi päivittää ja ylläpitää.",
+              "Sivu, jolla olet parhaillaan! Tehty Reactilla, TypeScriptillä ja i18nextillä. Tein tämän sivuston vaihtoehdoksi perinteiselle CV:lle ja saadakseni paikan jossa jakaa projektejani ja tietojani, jota on helpompi päivittää ja ylläpitää.",
           },
         },
       },
