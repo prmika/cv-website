@@ -1,8 +1,9 @@
 import { motion } from "framer-motion";
-import { t } from "i18next";
 import { useTranslation } from "react-i18next";
 
-const skillsMatrixData = [
+type Skill = { name?: string; nameKey?: string; level: number };
+
+const skillsMatrixData: { category: string; items: Skill[] }[] = [
   {
     category: "skills.frontend",
     items: [
@@ -26,7 +27,7 @@ const skillsMatrixData = [
   {
     category: "skills.tools",
     items: [
-      { name: t("skills.aiTools"), level: 4 },
+      { nameKey: "skills.aiTools", level: 4 },
       { name: "GCP", level: 3 },
       { name: "SQL", level: 3 },
       { name: "Azure DevOps", level: 3 },
@@ -85,7 +86,9 @@ export const Skills = () => {
                   </div>
                   {category.items.map((skill, skillIdx) => (
                     <div key={skillIdx} className="matrix-row">
-                      <div className="matrix-col-skill">{skill.name}</div>
+                      <div className="matrix-col-skill">
+                        {skill.nameKey ? t(skill.nameKey) : skill.name}
+                      </div>
 
                       {/* Levels - 1, 2, 3, 4, 5 */}
                       <div className="matrix-col-level">

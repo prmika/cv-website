@@ -23,7 +23,7 @@ const resources = {
         title: "About Me",
         p1: "I'm a passionate software developer with expertise in modern web technologies. I have experience in both frontend and backend development, and I enjoy working on projects that allow me to learn and grow as a developer. I'm a quick learner and a team player who is always eager to contribute and produce high-quality code.",
         p2: "When I'm not coding, you'll likely find me either Muay Thai boxing or playing tennis.",
-        location: "Finland, Tampere",
+        location: "Tampere, Finland",
       },
       experience: {
         title: "Experience",
@@ -89,12 +89,12 @@ const resources = {
           QuestionsApp: {
             title: "Questions App",
             description:
-              "A simple web application built with React and JavaScript. Made to my graduation party. The game has a board with different categories and players selects a question from the board and answers it.",
+              "A simple web application built with React and JavaScript. Made to my graduation party. The game has a board with different categories and players select a question from the board and answers it.",
           },
           personalWebsite: {
             title: "Personal Website",
             description:
-              "The website you are currently on! Built with React, TypeScript and i18next. I built this website for alternative to a traditional CV and to have a place to share my projects and skills in a more interactive way.",
+              "The website you are currently on! Built with React, TypeScript and i18next. I built this website as an alternative to a traditional CV and to have a place to share my projects and skills in a more interactive way.",
           },
         },
       },
@@ -126,13 +126,13 @@ const resources = {
       },
       about: {
         title: "Tietoja minusta",
-        p1: "Olen motivoitunut ja tuloshakuinen Full Stack-kehittäjä, jolta hoituu sekä frontend- että backend-kehitys. Minulta löytyy kokemusta myös esimerkiksi integraatioiden toteuttamisesta suunnittelusta aina julkaisuun asti. Olen nopea oppimaan uusia teknologioita ja työkaluja. Pystyn itseohjautuvaan työskentelyyn sekä työskentelen mielelläni tiimin jäsenenä muita auttaen, ja pyrin aina tuottamaan laadukasta   koodia.",
-        p2: "Jos en koodaa, olen todennäköisesti joko thai nyrkkeilemässä tai pelaamassa tennistä.",
+        p1: "Olen motivoitunut ja tuloshakuinen Full Stack -kehittäjä, jolta hoituu sekä frontend- että backend-kehitys. Minulta löytyy kokemusta myös esimerkiksi integraatioiden toteuttamisesta suunnittelusta aina julkaisuun asti. Olen nopea oppimaan uusia teknologioita ja työkaluja. Pystyn itseohjautuvaan työskentelyyn sekä työskentelen mielelläni tiimin jäsenenä muita auttaen, ja pyrin aina tuottamaan laadukasta koodia.",
+        p2: "Jos en koodaa, olen todennäköisesti joko thainyrkkeilemässä tai pelaamassa tennistä.",
         location: "Tampere, Suomi",
       },
       experience: {
         title: "Kokemus",
-        present: "",
+        present: "nyt",
         summer: "Kesä",
         jobs: {
           ramboll: {
@@ -150,7 +150,7 @@ const resources = {
           school: {
             title: "Tietotekniikan insinöörin tutkinto-ohjelma",
             company: "Tampereen ammattikorkeakoulu",
-            p1: 'Opiskelin ohjelmistokehitystä painottuen web-kehitykseen. Suoritin myös opiskelijavaihdon Instituto Superior de Engenharia do Porto (ISEP) -yliopistossa Portugalissa talvella 2022-2023. Opinnäytetyöni tein aiheena "GitHub Copilotin käyttö ohjelmistokehityksen edistämiseksi", jossa selvitettiin tekoälypariohjelmoijan käyttöönottoa kehitystiimissä.',
+            p1: 'Opiskelin ohjelmistokehitystä painottuen web-kehitykseen. Suoritin myös opiskelijavaihdon Instituto Superior de Engenharia do Porto (ISEP) -korkeakoulussa Portugalissa talvella 2022-2023. Opinnäytetyöni tein aiheena "GitHub Copilotin käyttö ohjelmistokehityksen edistämiseksi", jossa selvitettiin tekoälypariohjelmoijan käyttöönottoa kehitystiimissä.',
             thesis: "Opinnäytetyö",
           },
         },
@@ -160,7 +160,7 @@ const resources = {
         frontend: "Frontend",
         backend: "Backend",
         tools: "Työkalut & Muut",
-        aiTools: "AI työkalut", 
+        aiTools: "AI-työkalut",
         matrix: {
           skill: "Taito",
           fundamental: "Perusteet",
@@ -169,7 +169,7 @@ const resources = {
           expert: "Kiitettävä",
           master: "Erinomainen",
         },
-        description: "Taulukko on itsearviointi taidoistani eri teknologioissa. Perusteet ja keskitason voisi ajatella Junior-tasoksi, hyvän ja kiitettävän Mid-tasoksi ja erinomaisen Senior-tasoksi. Nykypäivänä perusteiden ja hyvän välinen ero on mielestäni pieni tekoälytyökalujen, kuten GitHub Copilotin ansiosta. Tämän vuoksi olen nostanut AI-työkalut omaan kategoriaansa ja arvioinut ne korkealle, koska uskon niiden olevan merkittävä tekijä ohjelmistokehityksen tulevaisuudessa. ",
+        description: "Taulukko on itsearviointi taidoistani eri teknologioissa. Perusteet ja keskitason voisi ajatella Junior-tasoksi, hyvän ja kiitettävän Mid-tasoksi ja erinomaisen Senior-tasoksi. Nykypäivänä perusteiden ja hyvän välinen ero on mielestäni pieni tekoälytyökalujen, kuten GitHub Copilotin ansiosta. Tämän vuoksi olen nostanut AI-työkalut omaan kategoriaansa ja arvioinut ne korkealle, koska uskon niiden olevan merkittävä tekijä ohjelmistokehityksen tulevaisuudessa.",
       },
       projects: {
         title: "Projektit",
