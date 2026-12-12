@@ -67,7 +67,7 @@ export const NavBar = ({
           <button
             className="lang-toggle"
             onClick={toggleLanguage}
-            aria-label={t("nav.language")}
+            aria-label={`${t("nav.language")}: ${i18n.language === "fi" ? "EN" : "FI"}`}
           >
             {i18n.language === "fi" ? "EN" : "FI"}
           </button>

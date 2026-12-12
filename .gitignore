@@ -22,3 +22,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Test and screenshot output
+screenshots/
+test-results/
+playwright-report/
