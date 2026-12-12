@@ -35,7 +35,7 @@ function App() {
         toggleTheme={toggleTheme}
         scrollToSection={scrollToSection}
       />
-      <Hero scrollToSection={scrollToSection} />
+      <Hero />
       <About />
       <Experience />
       <Skills />
