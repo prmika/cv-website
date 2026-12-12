@@ -88,7 +88,7 @@ const resources = {
           homeAutomation: {
             title: "Home Automation",
             description:
-              "A home automation system built using Node-RED on Android tablet and IoT devices. It allows me to control and automate various aspects of my home, such as lighting.",
+              "A self-hosted smart home running on my own Linux server. Home Assistant is the hub, with Matter and MQTT devices, music in every room, and private remote access over a VPN. Before that I built a setup with Node-RED on an Android tablet.",
           },
           QuestionsApp: {
             title: "Questions App",
@@ -197,7 +197,7 @@ const resources = {
           homeAutomation: {
             title: "Kotiautomaatio",
             description:
-              "Kotiautomaatiojärjestelmä, joka on rakennettu Node-RED:llä Android-tabletille ja IoT-laitteilla. Sen avulla voin hallita ja automatisoida kotini eri osa-alueita, kuten valaistusta.",
+              "Itse ylläpitämä kotiautomaatio omalla Linux-palvelimellani: Home Assistant keskuksena, Matter- ja MQTT-laitteet, musiikki joka huoneeseen ja etäkäyttö suojatun VPN-yhteyden kautta. Aiemmin käytin Node-RED:iä Android-tabletilla.",
           },
           QuestionsApp: {
             title: "Questions App",

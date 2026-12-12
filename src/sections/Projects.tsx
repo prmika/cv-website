@@ -26,7 +26,7 @@ const projects: Project[] = [
   {
     id: "homeAutomation",
     title: "Home Automation",
-    tech: ["node-red", "IoT", "Android", "Linux", "Vue.js"],
+    tech: ["Home Assistant", "Docker", "Matter", "MQTT", "Linux", "Tailscale"],
   },
   {
     id: "QuestionsApp",
