@@ -54,7 +54,7 @@ export const Skills = () => {
         >
           <h2>{t("skills.title")}</h2>
 
-          <div className="metrics-wrapper">
+          <div className="metrics-wrapper" role="region" aria-label={t("skills.title")} tabIndex={0}>
             <div className="skills-matrix">
               {/* Matrix Header */}
               <div className="matrix-header">
