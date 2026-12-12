@@ -1,11 +1,7 @@
 import { motion } from "framer-motion";
 import { useTranslation } from "react-i18next";
 
-interface HeroProps {
-  scrollToSection: (sectionId: string) => void;
-}
-
-export const Hero = ({ }: HeroProps) => {
+export const Hero = () => {
   const { t } = useTranslation();
 
   return (
