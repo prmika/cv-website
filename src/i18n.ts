@@ -11,6 +11,10 @@ const resources = {
         skills: "Skills",
         projects: "Projects",
         contact: "Contact",
+        label: "Main navigation",
+        menu: "Toggle menu",
+        language: "Switch language",
+        theme: "Toggle dark mode",
       },
       hero: {
         title: "Software Developer",
@@ -116,6 +120,10 @@ const resources = {
         skills: "Taidot",
         projects: "Projektit",
         contact: "Yhteystiedot",
+        label: "Päävalikko",
+        menu: "Avaa tai sulje valikko",
+        language: "Vaihda kieltä",
+        theme: "Vaihda tumma tila päälle tai pois",
       },
       hero: {
         title: "Ohjelmistokehittäjä",

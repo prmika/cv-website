@@ -14,7 +14,7 @@ const projects: Project[] = [
   {
     id: "taxHelper",
     title: "Tax Helper",
-    tech: ["Python", "FastAPI", "React", "TypeScript"],
+    tech: ["C#", ".NET", "React", "TypeScript"],
     github: "https://github.com/prmika/coinmotion-transaction-helper",
   },
   {
