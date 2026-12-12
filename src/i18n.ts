@@ -68,7 +68,8 @@ const resources = {
           expert: "Expert",
           master: "Master",
         },
-        description: "The table is a self-assessment of my skills in different technologies. Nowadays, I feel the gap between fundamental and good is small thanks to AI tools like GitHub Copilot. For this reason, I have put AI tools in their own category and rated them highly, as I believe they are a significant factor in the future of software development.",
+        description:
+          "The table is a self-assessment of my skills in different technologies. Nowadays, I feel the gap between fundamental and good is small thanks to AI tools like GitHub Copilot. For this reason, I have put AI tools in their own category and rated them highly, as I believe they are a significant factor in the future of software development.",
       },
       projects: {
         title: "Projects",
@@ -165,7 +166,7 @@ const resources = {
               "Prototype and portfolio project, not a production tax service. Reports are informational and not tax advice. Authentication is in progress and not shipped. Binance is a configuration placeholder, not a working integration.",
             privacyTitle: "Privacy",
             privacy:
-              "Reports are kept in server memory and removed after download or after 30 minutes. Transaction files can contain sensitive data.",
+              "Reports are kept in server memory and removed after download or after 30 minutes.",
             repoLink: "GitHub repository",
             wikiLink: "Project wiki",
           },
@@ -173,8 +174,7 @@ const resources = {
       },
       contact: {
         title: "Get In Touch",
-        description:
-          "",
+        description: "",
       },
       footer: {
         rights: "All rights reserved.",
@@ -246,7 +246,8 @@ const resources = {
           expert: "Kiitettävä",
           master: "Erinomainen",
         },
-        description: "Taulukko on itsearviointi taidoistani eri teknologioissa. Perusteet ja keskitason voisi ajatella Junior-tasoksi, hyvän ja kiitettävän Mid-tasoksi ja erinomaisen Senior-tasoksi. Nykypäivänä perusteiden ja hyvän välinen ero on mielestäni pieni tekoälytyökalujen, kuten GitHub Copilotin ansiosta. Tämän vuoksi olen nostanut AI-työkalut omaan kategoriaansa ja arvioinut ne korkealle, koska uskon niiden olevan merkittävä tekijä ohjelmistokehityksen tulevaisuudessa.",
+        description:
+          "Taulukko on itsearviointi taidoistani eri teknologioissa. Perusteet ja keskitason voisi ajatella Junior-tasoksi, hyvän ja kiitettävän Mid-tasoksi ja erinomaisen Senior-tasoksi. Nykypäivänä perusteiden ja hyvän välinen ero on mielestäni pieni tekoälytyökalujen, kuten GitHub Copilotin ansiosta. Tämän vuoksi olen nostanut AI-työkalut omaan kategoriaansa ja arvioinut ne korkealle, koska uskon niiden olevan merkittävä tekijä ohjelmistokehityksen tulevaisuudessa.",
       },
       projects: {
         title: "Projektit",
@@ -285,7 +286,7 @@ const resources = {
           close: "Sulje projektin lisätiedot",
           taxHelper: {
             summary:
-              "Web-sovellus, joka muuttaa kryptovaluuttojen transaktiotiedostot luovutusvoittoraporteiksi. Se lukee pörssin CSV-tiedoston, laskee hankintamenon FIFO-menetelmällä ja tuottaa ladattavan PDF-raporttipaketin. Tein sen omaan veroilmoitukseeni ja muokkasin siitä full-stack-portfoliohankkeen.",
+              "Web-sovellus, joka muuttaa kryptovaluuttojen transaktiotiedostot luovutusvoittoraporteiksi. Se lukee pörssin CSV-tiedoston, laskee hankintamenon FIFO-menetelmällä ja tuottaa ladattavan PDF-raportit.",
             images: {
               welcome:
                 "Luovutusvoittoverolaskurin aloitusnäkymä, jossa on ohjatut vaiheet transaktiotiedoston lataamiseen.",
@@ -294,12 +295,12 @@ const resources = {
             },
             problemTitle: "Ongelma ja oma rooli",
             problem:
-              "Pörssien CSV-viennit eivät ole veroilmoituksia. Hankintaerien kohdistaminen myyntiin ja tarkistus, että luvut täsmäävät, on käsityötä. Suunnittelin domain-mallin, laskentasäännöt, API:n ja käyttöliittymän.",
+              "Pörssien CSV-raportit eivät ole suoraan veroilmoituksia. Hankintaerien kohdistaminen myynteihin ja tarkistus, että luvut täsmäävät, on ollut käsityötä. Suunnittelin tähän laskentasäännöt, API:n ja käyttöliittymän helpottamaan verotuksenprosessia.",
             featuresTitle: "Ominaisuudet",
             features: [
               "CSV-tuonti validoinnilla ja selkeillä virheilmoituksilla",
               "FIFO-hankintameno kryptovaluutoittain, hankintameno-olettama huomioiden",
-              "Varaston tarkistus, joka estää raportin tuottamisen, jos historia on puutteellinen",
+              "Tietojen tarkistus, joka estää raportin tuottamisen, jos historia on puutteellinen",
               "PDF-raportit kryptovaluutoittain ZIP-pakettina, tarvittaessa vuosirajauksella",
               "Suomen- ja englanninkielinen käyttöliittymä sekä ohjattu latausvaihe",
             ],
@@ -340,10 +341,10 @@ const resources = {
             ],
             statusTitle: "Tila",
             status:
-              "Prototyyppi ja portfolio-projekti, ei tuotantokäyttöön tarkoitettu veropalvelu. Raportit ovat informatiivisia eivätkä ole veroneuvontaa. Kirjautuminen on kesken eikä ole julkaistu. Binance on vain konfiguraatiopaikka, ei toimiva integraatio.",
+              "Prototyyppi ja portfolio-projekti, ei tuotantokäyttöön tarkoitettu veropalvelu. Raportit ovat informatiivisia. Kirjautuminen on kesken eikä ole julkaistu. Suomalaiset kryptopörssit alkavat välittämään tiedot suoraan verottajalle joten tämän palvelun tarve poistuu käytännössä.",
             privacyTitle: "Tietosuoja",
             privacy:
-              "Raportit säilytetään palvelimen muistissa ja poistetaan latauksen jälkeen tai 30 minuutin kuluttua. Transaktiotiedostot voivat sisältää arkaluonteisia tietoja.",
+              "Raportit säilytetään palvelimen muistissa ja poistetaan latauksen jälkeen tai 30 minuutin kuluttua.",
             repoLink: "GitHub-repositorio",
             wikiLink: "Projektin wiki",
           },
@@ -351,8 +352,7 @@ const resources = {
       },
       contact: {
         title: "Ota yhteyttä",
-        description:
-          "",
+        description: "",
       },
       footer: {
         rights: "Kaikki oikeudet pidätetään.",
