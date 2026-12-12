@@ -1,29 +1,26 @@
-# Personal portfolio / CV website
+# Miika Kauppinen: portfolio
 
-Single-page portfolio built with React 19, TypeScript and Vite. Content is available in English and Finnish (i18next, language detected from the browser, toggle in the nav bar). Animations use Framer Motion; icons come from lucide-react. Analytics via Vercel Analytics and Speed Insights.
+Single-page personal portfolio site (React 19, TypeScript, Vite) with English and Finnish translations.
 
-## Requirements
+## Run
 
-- Node.js 20.19+ (required by Vite 7) and npm
+```sh
+npm ci
+npm run dev
+```
 
-## Scripts
+Production build: `npm run build` (preview with `npm run preview`).
 
-| Command | What it does |
-| --- | --- |
-| `npm ci` | Install exact dependencies from `package-lock.json` |
-| `npm run dev` | Start the Vite dev server with HMR |
-| `npm run lint` | Run ESLint |
-| `npm run build` | Type-check (`tsc -b`) and build to `dist/` |
-| `npm run preview` | Serve the production build locally |
+## Test
 
-## Structure
+```sh
+npm run lint
+npm run typecheck
+npm run test:unit   # Vitest + React Testing Library
+npm run test:e2e    # Playwright + axe (desktop and mobile); first run: npx playwright install chromium
+npm run screenshots # writes full-page PNGs to screenshots/
+```
 
-- `src/App.tsx` - page layout, theme and menu state
-- `src/components/NavBar.tsx` - navigation, language and theme toggles
-- `src/sections/` - Hero, About, Experience, Skills, Projects, Contact
-- `src/i18n.ts` - all `en` and `fi` texts; keep both trees in sync
-- `src/App.css`, `src/index.css` - styles; dark mode is the `.dark` class on the root `.app` element
+## Contributing
 
-## Translations
-
-Every key added to the `en` tree in `src/i18n.ts` must also be added to `fi` (and vice versa).
+See [AGENTS.md](AGENTS.md) for layout, conventions and PR rules.
