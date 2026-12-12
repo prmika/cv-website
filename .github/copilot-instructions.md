@@ -6,14 +6,15 @@ React + TypeScript + Vite single-page portfolio site with Framer Motion animatio
 
 ### Component Structure
 
-- **Single-page layout**: All sections in `App.tsx` with smooth scroll navigation
+- **Single-page layout**: `App.tsx` renders `NavBar` and all sections from `src/sections/` with smooth scroll navigation
 - **Sections**: Modular sections in `src/sections/` (e.g., `Projects.tsx`)
+- **i18n**: i18next + react-i18next; all texts in `src/i18n.ts` (`en` and `fi` trees must have the same keys, use `t("section.key")`, never hard-code visible text)
 - **Icons**: `lucide-react` for consistent iconography
 - **Animations**: Framer Motion (`motion` components) for entrance effects
 
 ### Key Patterns
 
-- **Theme toggle**: Dark mode via CSS class on root element (`dark` class)
+- **Theme toggle**: Dark mode via CSS class on root element (`dark` class on the `.app` div in `App.tsx`)
 - **Smooth scroll**: `element.scrollIntoView({ behavior: "smooth" })` for navigation
 - **Responsive menu**: Mobile hamburger menu with state-driven open/close
 
@@ -22,20 +23,19 @@ React + TypeScript + Vite single-page portfolio site with Framer Motion animatio
 ### Running Locally
 
 **Development server** (Vite with HMR):
-```powershell
+```sh
 npm run dev
 ```
 
-Available in VS Code tasks:
-- **Task**: "Start Development Server" (`npm run dev`) - runs as background task
+Lint with `npm run lint` before committing; `npm run build` also type-checks.
 
 **Build for production**:
-```powershell
+```sh
 npm run build
 ```
 
 **Preview production build**:
-```powershell
+```sh
 npm run preview
 ```
 
