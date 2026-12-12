@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import { Menu, X, Moon, Sun } from "lucide-react";
 import { useTranslation } from "react-i18next";
 
@@ -18,22 +19,32 @@ export const NavBar = ({
 }: NavBarProps) => {
   const { t, i18n } = useTranslation();
 
+  useEffect(() => {
+    document.documentElement.lang = i18n.language.startsWith("fi") ? "fi" : "en";
+  }, [i18n.language]);
+
   const toggleLanguage = () => {
     i18n.changeLanguage(i18n.language === "fi" ? "en" : "fi");
   };
 
   return (
-    <nav className="nav">
+    <nav className="nav" aria-label={t("nav.label")}>
       <div className="nav-container">
         {/* Left side - Menu toggle */}
         <div className="nav-left">
-          <button className="menu-toggle" onClick={toggleMenu}>
+          <button
+            className="menu-toggle"
+            onClick={toggleMenu}
+            aria-label={t("nav.menu")}
+            aria-expanded={isMenuOpen}
+            aria-controls="nav-links"
+          >
             {isMenuOpen ? <X size={24} /> : <Menu size={24} />}
           </button>
         </div>
 
         {/* Center - Navigation links */}
-        <div className={`nav-links ${isMenuOpen ? "open" : ""}`}>
+        <div id="nav-links" className={`nav-links ${isMenuOpen ? "open" : ""}`}>
           <a href="#about" onClick={() => scrollToSection("about")}>
             {t("nav.about")}
           </a>
@@ -56,10 +67,15 @@ export const NavBar = ({
           <button
             className="lang-toggle"
             onClick={toggleLanguage}
+            aria-label={t("nav.language")}
           >
             {i18n.language === "fi" ? "EN" : "FI"}
           </button>
-          <button className="theme-toggle" onClick={toggleTheme}>
+          <button
+            className="theme-toggle"
+            onClick={toggleTheme}
+            aria-label={t("nav.theme")}
+          >
             {isDarkMode ? <Sun size={20} /> : <Moon size={20} />}
           </button>
         </div>
