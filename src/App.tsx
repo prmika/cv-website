@@ -38,8 +38,8 @@ function App() {
       <Hero />
       <About />
       <Experience />
-      <Skills />
       <Projects />
+      <Skills />
       <Contact />
       <footer className="footer">
         <div className="container">

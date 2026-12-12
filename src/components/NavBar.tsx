@@ -51,11 +51,11 @@ export const NavBar = ({
           <a href="#experience" onClick={() => scrollToSection("experience")}>
             {t("nav.experience")}
           </a>
-          <a href="#skills" onClick={() => scrollToSection("skills")}>
-            {t("nav.skills")}
-          </a>
           <a href="#projects" onClick={() => scrollToSection("projects")}>
             {t("nav.projects")}
+          </a>
+          <a href="#skills" onClick={() => scrollToSection("skills")}>
+            {t("nav.skills")}
           </a>
           <a href="#contact" onClick={() => scrollToSection("contact")}>
             {t("nav.contact")}
