@@ -68,12 +68,15 @@ const resources = {
           expert: "Expert",
           master: "Master",
         },
-        description: "The table is a self-assessment of my skills in different technologies. Nowadays, I feel the gap between fundamental and good is small thanks to AI tools like GitHub Copilot. For this reason, I have put AI tools in their own category and rated them highly, as I believe they are a significant factor in the future of software development.",
+        description:
+          "The table is a self-assessment of my skills in different technologies. Nowadays, I feel the gap between fundamental and good is small thanks to AI tools like GitHub Copilot. For this reason, I have put AI tools in their own category and rated them highly, as I believe they are a significant factor in the future of software development.",
       },
       projects: {
         title: "Projects",
         code: "Code",
         demo: "Live Demo",
+        viewDetails: "View details",
+        viewDetailsFor: "{{title}}: view details",
         items: {
           taxHelper: {
             title: "Tax Helper",
@@ -101,11 +104,77 @@ const resources = {
               "The website you are currently on! Built with React, TypeScript and i18next. I built this website as an alternative to a traditional CV and to have a place to share my projects and skills in a more interactive way.",
           },
         },
+        details: {
+          close: "Close project details",
+          taxHelper: {
+            summary:
+              "A web app that turns cryptocurrency transaction exports into capital-gains reports. It parses a broker CSV, calculates cost basis with FIFO, and produces a downloadable PDF report bundle. I built it for my own tax reporting and turned it into a full-stack portfolio project.",
+            images: {
+              welcome:
+                "Tax Helper welcome screen with the guided steps for uploading a transaction file.",
+              upload:
+                "Tax Helper upload dialog for choosing a CSV transaction file.",
+            },
+            problemTitle: "Problem and my role",
+            problem:
+              "Broker exports are not tax reports. Matching purchase lots to sales, handling fees and deemed costs, and proving the numbers add up is manual work. I designed the domain model, the calculation rules, the API and the frontend.",
+            featuresTitle: "Features",
+            features: [
+              "CSV import with validation and clear errors",
+              "FIFO cost basis per cryptocurrency, with deemed-cost rule",
+              "Fail-closed inventory check, so a report is not produced when the history is incomplete",
+              "PDF reports per cryptocurrency, bundled as a ZIP, optionally filtered by year",
+              "Finnish and English interface with a guided upload flow",
+            ],
+            stackTitle: "Tech stack",
+            stack: [
+              ".NET 10",
+              "ASP.NET Core Minimal APIs",
+              "Clean Architecture (Domain, Application, Infrastructure, API)",
+              "QuestPDF",
+              "React",
+              "TypeScript",
+              "Vite",
+              "Playwright",
+              "GitHub Actions",
+            ],
+            highlightsTitle: "Recent highlights",
+            highlights: [
+              {
+                text: "Exact decimal money arithmetic replaces floating point, with golden-vector tests that pin the expected outputs",
+                date: "2026-11-25",
+              },
+              {
+                text: "Inventory shortfalls fail closed instead of producing partial reports",
+                date: "2026-11-09",
+              },
+              {
+                text: "The CSV parser rejects malformed rows, duplicate headers and negative amounts, and handles quoted newlines and CR-only files",
+                date: "2026-11-30 to 2026-12-02",
+              },
+              {
+                text: "Fees are shown separately, not folded into cost basis",
+                date: "2026-12-12",
+              },
+              {
+                text: "Keyboard-accessible upload dialog with focus trap",
+                date: "2026-12-12",
+              },
+            ],
+            statusTitle: "Status",
+            status:
+              "Prototype and portfolio project, not a production tax service. Reports are informational and not tax advice. Authentication is in progress and not shipped. Binance is a configuration placeholder, not a working integration.",
+            privacyTitle: "Privacy",
+            privacy:
+              "Reports are kept in server memory and removed after download or after 30 minutes.",
+            repoLink: "GitHub repository",
+            wikiLink: "Project wiki",
+          },
+        },
       },
       contact: {
         title: "Get In Touch",
-        description:
-          "",
+        description: "",
       },
       footer: {
         rights: "All rights reserved.",
@@ -177,12 +246,15 @@ const resources = {
           expert: "Kiitettävä",
           master: "Erinomainen",
         },
-        description: "Taulukko on itsearviointi taidoistani eri teknologioissa. Perusteet ja keskitason voisi ajatella Junior-tasoksi, hyvän ja kiitettävän Mid-tasoksi ja erinomaisen Senior-tasoksi. Nykypäivänä perusteiden ja hyvän välinen ero on mielestäni pieni tekoälytyökalujen, kuten GitHub Copilotin ansiosta. Tämän vuoksi olen nostanut AI-työkalut omaan kategoriaansa ja arvioinut ne korkealle, koska uskon niiden olevan merkittävä tekijä ohjelmistokehityksen tulevaisuudessa.",
+        description:
+          "Taulukko on itsearviointi taidoistani eri teknologioissa. Perusteet ja keskitason voisi ajatella Junior-tasoksi, hyvän ja kiitettävän Mid-tasoksi ja erinomaisen Senior-tasoksi. Nykypäivänä perusteiden ja hyvän välinen ero on mielestäni pieni tekoälytyökalujen, kuten GitHub Copilotin ansiosta. Tämän vuoksi olen nostanut AI-työkalut omaan kategoriaansa ja arvioinut ne korkealle, koska uskon niiden olevan merkittävä tekijä ohjelmistokehityksen tulevaisuudessa.",
       },
       projects: {
         title: "Projektit",
         code: "Repo",
         demo: "Live Demo",
+        viewDetails: "Katso lisätiedot",
+        viewDetailsFor: "{{title}}: katso lisätiedot",
         items: {
           taxHelper: {
             title: "Luovutusvoittoverolaskuri",
@@ -210,11 +282,77 @@ const resources = {
               "Sivu, jolla olet parhaillaan! Tehty Reactilla, TypeScriptillä ja i18nextillä. Tein tämän sivuston vaihtoehdoksi perinteiselle CV:lle ja saadakseni paikan jossa jakaa projektejani ja tietojani, jota on helpompi päivittää ja ylläpitää.",
           },
         },
+        details: {
+          close: "Sulje projektin lisätiedot",
+          taxHelper: {
+            summary:
+              "Web-sovellus, joka muuttaa kryptovaluuttojen transaktiotiedostot luovutusvoittoraporteiksi. Se lukee pörssin CSV-tiedoston, laskee hankintamenon FIFO-menetelmällä ja tuottaa ladattavan PDF-raportit.",
+            images: {
+              welcome:
+                "Luovutusvoittoverolaskurin aloitusnäkymä, jossa on ohjatut vaiheet transaktiotiedoston lataamiseen.",
+              upload:
+                "Luovutusvoittoverolaskurin latausikkuna CSV-transaktiotiedoston valitsemiseen.",
+            },
+            problemTitle: "Ongelma ja oma rooli",
+            problem:
+              "Pörssien CSV-raportit eivät ole suoraan veroilmoituksia. Hankintaerien kohdistaminen myynteihin ja tarkistus, että luvut täsmäävät, on ollut käsityötä. Suunnittelin tähän laskentasäännöt, API:n ja käyttöliittymän helpottamaan verotuksenprosessia.",
+            featuresTitle: "Ominaisuudet",
+            features: [
+              "CSV-tuonti validoinnilla ja selkeillä virheilmoituksilla",
+              "FIFO-hankintameno kryptovaluutoittain, hankintameno-olettama huomioiden",
+              "Tietojen tarkistus, joka estää raportin tuottamisen, jos historia on puutteellinen",
+              "PDF-raportit kryptovaluutoittain ZIP-pakettina, tarvittaessa vuosirajauksella",
+              "Suomen- ja englanninkielinen käyttöliittymä sekä ohjattu latausvaihe",
+            ],
+            stackTitle: "Teknologiat",
+            stack: [
+              ".NET 10",
+              "ASP.NET Core Minimal APIs",
+              "Clean Architecture (Domain, Application, Infrastructure, API)",
+              "QuestPDF",
+              "React",
+              "TypeScript",
+              "Vite",
+              "Playwright",
+              "GitHub Actions",
+            ],
+            highlightsTitle: "Viimeaikaiset kohokohdat",
+            highlights: [
+              {
+                text: "Tarkka desimaalilaskenta korvaa liukuluvut, ja golden-vector-testit lukitsevat odotetut tulokset",
+                date: "2026-11-25",
+              },
+              {
+                text: "Varastovajeet pysäyttävät raportin tuottamisen osittaisen raportin sijaan",
+                date: "2026-11-09",
+              },
+              {
+                text: "CSV-jäsennin hylkää virheelliset rivit, päällekkäiset otsikot ja negatiiviset määrät sekä osaa lukea lainausmerkeissä olevat rivinvaihdot ja pelkkää CR-rivinvaihtoa käyttävät tiedostot",
+                date: "2026-11-30 – 2026-12-02",
+              },
+              {
+                text: "Kulut näytetään erikseen, eikä niitä lasketa mukaan hankintamenoon",
+                date: "2026-12-12",
+              },
+              {
+                text: "Näppäimistöllä käytettävä latausikkuna, jossa fokus pysyy ikkunan sisällä",
+                date: "2026-12-12",
+              },
+            ],
+            statusTitle: "Tila",
+            status:
+              "Prototyyppi ja portfolio-projekti, ei tuotantokäyttöön tarkoitettu veropalvelu. Raportit ovat informatiivisia. Kirjautuminen on kesken eikä ole julkaistu. Suomalaiset kryptopörssit alkavat välittämään tiedot suoraan verottajalle joten tämän palvelun tarve poistuu käytännössä.",
+            privacyTitle: "Tietosuoja",
+            privacy:
+              "Raportit säilytetään palvelimen muistissa ja poistetaan latauksen jälkeen tai 30 minuutin kuluttua.",
+            repoLink: "GitHub-repositorio",
+            wikiLink: "Projektin wiki",
+          },
+        },
       },
       contact: {
         title: "Ota yhteyttä",
-        description:
-          "",
+        description: "",
       },
       footer: {
         rights: "Kaikki oikeudet pidätetään.",
